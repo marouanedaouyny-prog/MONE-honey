@@ -1,0 +1,8 @@
+{
+  "name": "Meli — Raw Honey",
+  "description": "Raw wildflower, acacia, and buckwheat honey harvested the slow, natural way.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
